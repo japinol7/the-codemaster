@@ -5,6 +5,7 @@
 ### New features and improvements:
 
 * Upgrade dependencies.
+* Upgrade saved data example.
 
 <br>
 
