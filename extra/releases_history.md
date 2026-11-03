@@ -6,6 +6,7 @@
 
 * Upgrade dependencies.
 
+<br>
 
 ## v0.0.14
 
