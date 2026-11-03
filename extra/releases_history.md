@@ -1,5 +1,12 @@
 # Release History
 
+## v0.0.15
+
+### New features and improvements:
+
+* Upgrade dependencies.
+
+
 ## v0.0.14
 
 ### New features and improvements:

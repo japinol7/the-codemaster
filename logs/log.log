@@ -1,3 +1,6 @@
-No datetime | INFO | Start app codemaster version: 0.0.14
-No datetime | INFO | App arguments:
-No datetime | INFO | End app codemaster
+2026-07-21 21:02:08.853 | INFO | Start app codemaster version: 0.0.15
+2026-07-21 21:02:08.854 | INFO | App arguments: -d -t -m
+2026-07-21 21:02:16.921 | INFO | Load last saved game
+2026-07-21 21:02:16.921 | WARNING | Error loading last saved game data: No saved data to load. Maybe last game ended with a Game Over or a Win?
+2026-07-21 21:02:16.921 | INFO | Clean game data
+2026-07-21 21:02:23.287 | INFO | End app codemaster

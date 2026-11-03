@@ -5,7 +5,7 @@
 <br />
 
 	program: The CodeMaster. Nightmare on Bots' Island.
-	version: 0.0.14
+	version: 0.0.15
 	author: Joan A. Pinol
 	author_nickname: japinol
 	author_gitHub: japinol7
@@ -15,7 +15,7 @@
 <br />
 
 	Dependencies: pygame-ce, pygame-gui.
-	Python requires: 3.13 or greater.
+	Python requires: 3.14 or greater.
 <br />
 
 	Licenses: 
