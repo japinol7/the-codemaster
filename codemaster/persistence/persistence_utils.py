@@ -49,8 +49,8 @@ def get_persistence_directories():
                     if f.is_dir() and f.name.lower() != PERSISTENCE_AUTO_SAVED_GAME_NAME]
     except Exception as e:
         log.warning(f"ERROR: Cannot access directory: {e}")
-    finally:
-        return sub_dirs
+
+    return sub_dirs
 
 
 def get_persistence_can_continue_game():
