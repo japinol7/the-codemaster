@@ -2,7 +2,7 @@ The MIT License (MIT)
 
 This license applies to the source code of the game "The CodeMaster.
 Nightmare on Bots' Island."
-Copyright (c) 1987, 1988, 2015, 2021, 2024, 2025 by Joan A. Pinol.
+Copyright (c) 1987, 1988, 2015, 2021, 2024-2027 by Joan A. Pinol.
 
 This license does not apply to the artwork, story, music, nor the
 sound effects of "The CodeMaster. Nightmare on Bots' Island."

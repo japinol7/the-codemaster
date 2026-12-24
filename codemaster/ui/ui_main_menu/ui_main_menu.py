@@ -64,7 +64,7 @@ class UIMainMenu:
             "platformer game based on the 1988 RPG "
             "platformer game Pac's Revenge by @japinol.</p>\n"
             f'''<p>Website: <a href="{APP_WEBSITE_URL}">{APP_WEBSITE_URL}</a> </p>'''
-            "<p>(c) Joan A. Pinol 1987, 1988, 2015, 2021, 2024, 2025.</p>"
+            "<p>(c) Joan A. Pinol 1987, 1988, 2015, 2021, 2024-2027.</p>"
             f"<p>Version: {version.get_version()}</p>\n"
             "<p>Thanks for trying this demo! </p\n"
             "<p>Have a wonderful day!\n"

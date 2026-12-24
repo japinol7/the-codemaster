@@ -9,17 +9,16 @@
 	author: Joan A. Pinol
 	author_nickname: japinol
 	author_gitHub: japinol7
-	author_twitter: @japinol
 	description: A spin-off sci-fi mystery platformer action game 
       based on Pac's Revenge series of games by @japinol.
 <br />
 
 	Dependencies: pygame-ce, pygame-gui.
-	Python requires: 3.14 or greater.
+	Python requires: 3.15 or greater.
 <br />
 
 	Licenses: 
-      (c) Joan A. Pinol 1987, 1988, 2015, 2021, 2024, 2025.
+      (c) Joan A. Pinol 1987, 1988, 2015, 2021, 2024-2027.
       The source code for this game is licensed under the MIT License.
       Note that the artwork, story, music, and sound effects are 
       not covered in the MIT license for this game and may 

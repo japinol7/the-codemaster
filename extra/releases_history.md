@@ -4,8 +4,8 @@
 
 ### New features and improvements:
 
-* Upgrade dependencies.
 * Upgrade saved data example.
+* Upgrade dependencies, and Python version to 3.15.
 
 <br>
 

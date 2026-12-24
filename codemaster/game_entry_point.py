@@ -138,12 +138,14 @@ class Game:
             Settings.display_start_width = pg_display_info.current_w
             Settings.display_start_height = pg_display_info.current_h
             Settings.calculate_settings(full_screen=is_full_screen)
+
             # Set screen to the settings configuration
             Game.size = Settings.screen_width, Settings.screen_height
             Game.full_screen_flags = pg.FULLSCREEN if is_no_display_scaled else pg.FULLSCREEN | pg.SCALED
             Game.normal_screen_flags = pg.SHOWN if is_no_display_scaled else pg.SHOWN | pg.SCALED
             Game.screen_flags = Game.full_screen_flags if Settings.is_full_screen else Game.normal_screen_flags
             Game.screen = pg.display.set_mode(Game.size, Game.screen_flags)
+            
             # Load and render resources
             Resource.load_and_render_background_images()
             Resource.load_and_render_scorebar_images_and_txt()
@@ -511,6 +513,9 @@ class Game:
             self.level.update_pc_enter_level()
         else:
             self.debug_info.init_super_cheat()
+
+        # Repeat setting app start time close to the app loop
+        self.start_time = pg.time.get_ticks()
 
         not self.done and log.info("Start game")
         self._game_loop()
